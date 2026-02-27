@@ -1,0 +1,10 @@
+{
+    "delay": 30,
+    "target_channels": [],
+    "multimedia": [],
+    "image_source_folder": "",
+    "sleep_per_round": 3600,
+    "use_webhook": false,
+    "webhook_url": "",
+    "use_autoclear": false
+}
