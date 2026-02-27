@@ -37,7 +37,7 @@ sudo apt install git python3 python3-pip -y
 ```
 **3. Clone Repository Ini:**
 ```
-git clone [https://github.com/arifin32/GHOST-PILOT-DISCORD.git](https://github.com/arifin32/GHOST-PILOT-DISCORD.git)
+git clone [https://github.com/Arifin3222/ghost-pilot-discord[.git](https://github.com/Arifin3222/ghost-pilot-discord.git)
 cd GHOST-PILOT-DISCORD
 ```
 **4. Install Library Utama:**
